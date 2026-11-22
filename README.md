@@ -1,8 +1,18 @@
-# Plataforma Web para Automação da Análise Sensorial de Alimentos
+<p align="center">
+  <b>🌐 Choose your language · Escolha o idioma</b><br/><br/>
+  <img src="https://img.shields.io/badge/✓_English-current-1F6FEB?style=for-the-badge" alt="English (current)"/>
+  <a href="README.pt-BR.md">
+    <img src="https://img.shields.io/badge/Português-clique_para_ler_→-2EA043?style=for-the-badge" alt="Ler em português"/>
+  </a>
+</p>
+
+---
+
+# Web Platform for Automating Sensory Analysis of Food
 
 <p align="center">
-  <a href="https://github.com/jcesarmph-ui/DataAnalytics"><img src="https://img.shields.io/badge/Análise%20de%20Dados-2F80ED?style=for-the-badge" alt="Área: Análise de Dados"/></a>
-  <a href="https://github.com/jcesarmph-ui/DataAnalytics"><img src="https://img.shields.io/badge/Plataforma%20Web-6C63FF?style=for-the-badge" alt="Aplicação: Plataforma Web"/></a>
+  <a href="https://github.com/jcesarmph-ui/DataAnalytics"><img src="https://img.shields.io/badge/Data%20Analysis-2F80ED?style=for-the-badge" alt="Area: Data Analysis"/></a>
+  <a href="https://github.com/jcesarmph-ui/DataAnalytics"><img src="https://img.shields.io/badge/Web%20Platform-6C63FF?style=for-the-badge" alt="Application: Web Platform"/></a>
 </p>
 <p align="center">
   <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000" alt="JavaScript"/></a>
@@ -17,443 +27,439 @@
   <a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF" alt="VS Code"/></a>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/tipo-TCC-purple?style=flat-square" alt="Tipo: TCC"/>
-  <img src="https://img.shields.io/badge/avaliação-nota_máxima-brightgreen?style=flat-square" alt="Nota máxima"/>
-  <img src="https://img.shields.io/badge/curso-Engenharia_de_Controle_e_Automação-blue?style=flat-square" alt="Curso"/>
-  <img src="https://img.shields.io/badge/validação-26_voluntários-orange?style=flat-square" alt="26 voluntários"/>
-  <img src="https://img.shields.io/badge/idioma-pt--BR-green?style=flat-square" alt="Idioma"/>
+  <img src="https://img.shields.io/badge/type-undergraduate_thesis-purple?style=flat-square" alt="Type: undergraduate thesis"/>
+  <img src="https://img.shields.io/badge/grade-top_grade-brightgreen?style=flat-square" alt="Top grade"/>
+  <img src="https://img.shields.io/badge/program-Control_and_Automation_Engineering-blue?style=flat-square" alt="Program"/>
+  <img src="https://img.shields.io/badge/validation-26_volunteers-orange?style=flat-square" alt="26 volunteers"/>
 </p>
 
 <p align="center">
-  Trabalho de Conclusão de Curso, avaliado com <b>nota máxima</b>, que documenta o desenvolvimento de uma
-  plataforma web para automatizar os processos de análise sensorial de produtos alimentícios.
+  Undergraduate thesis, awarded the <b>top grade</b>, documenting the development of a web platform that automates
+  the sensory analysis processes of food products.
 </p>
 
 <p align="center">
-  <a href="#-visão-geral">Visão Geral</a> •
-  <a href="#-problema-abordado">Problema</a> •
-  <a href="#-solução-proposta">Solução</a> •
-  <a href="#-funcionalidades">Funcionalidades</a> •
-  <a href="#-arquitetura">Arquitetura</a> •
-  <a href="#-validação-e-resultados">Resultados</a> •
-  <a href="#-viabilidade-econômica">Viabilidade</a> •
-  <a href="#-documento-completo">Documento</a>
+  <a href="#-overview">Overview</a> •
+  <a href="#-problem-addressed">Problem</a> •
+  <a href="#-proposed-solution">Solution</a> •
+  <a href="#-features">Features</a> •
+  <a href="#-architecture">Architecture</a> •
+  <a href="#-validation-and-results">Results</a> •
+  <a href="#-economic-feasibility">Feasibility</a> •
+  <a href="#-full-document">Document</a>
 </p>
 
 ---
 
-## 📌 Visão Geral
+## 📌 Overview
 
-A proposta consiste em reunir, em **um único ambiente digital**, etapas que tradicionalmente podem exigir
-formulários, planilhas, cálculos estatísticos e tratamento manual de resultados. A plataforma foi concebida
-para organizar os experimentos, padronizar procedimentos, facilitar a coleta de respostas e automatizar o
-processamento dos dados.
+The proposal brings together, in **a single digital environment**, steps that traditionally may require forms,
+spreadsheets, statistical calculations and manual handling of results. The platform was designed to organize
+experiments, standardize procedures, make it easier to collect responses and automate data processing.
 
-O trabalho relaciona desenvolvimento web, automação de processos, estatística aplicada e análise de dados,
-demonstrando como ferramentas digitais podem contribuir para a eficiência de atividades experimentais.
+The work connects web development, process automation, applied statistics and data analysis, showing how digital
+tools can make experimental activities more efficient.
 
 <table>
   <tr>
-    <td align="center"><b>⏱️ 45,65%</b><br/>de redução no tempo total<br/>no cenário comparativo</td>
-    <td align="center"><b>👥 26</b><br/>voluntários nos testes<br/>de usabilidade</td>
-    <td align="center"><b>🧪 4</b><br/>modalidades de<br/>teste sensorial</td>
-    <td align="center"><b>⚡ ~2 min</b><br/>para criar uma análise<br/>sem experiência prévia</td>
+    <td align="center"><b>⏱️ 45.65%</b><br/>reduction in total time<br/>in the comparative scenario</td>
+    <td align="center"><b>👥 26</b><br/>volunteers in the<br/>usability tests</td>
+    <td align="center"><b>🧪 4</b><br/>sensory test<br/>methods</td>
+    <td align="center"><b>⚡ ~2 min</b><br/>to create an analysis<br/>with no prior experience</td>
   </tr>
 </table>
 
 > [!NOTE]
-> Este repositório reúne a **documentação do trabalho** (artigo completo em PDF). O código-fonte da
-> plataforma não faz parte deste repositório.
+> This repository contains the **documentation of the work** (full paper in PDF, written in Portuguese). The
+> platform's source code is not part of this repository.
 
 ```mermaid
 mindmap
-  root((Análise Sensorial Web))
-    Problema
-      Formulários e planilhas
-      Tabulação manual
-      Erros de transcrição
-      Retrabalho
-    Solução
-      Criação da análise
-      Balanceamento das amostras
-      Coleta digital de respostas
-      Relatórios automáticos
-    Testes sensoriais
-      Triangular direcional
-      Triangular não direcional
-      Pareada bilateral
-      Pareada unilateral
-    Tecnologias
+  root((Web Sensory Analysis))
+    Problem
+      Forms and spreadsheets
+      Manual tabulation
+      Transcription errors
+      Rework
+    Solution
+      Analysis creation
+      Sample balancing
+      Digital response collection
+      Automatic reports
+    Sensory tests
+      Directional triangle
+      Non-directional triangle
+      Two-sided paired
+      One-sided paired
+    Technologies
       HTML CSS JavaScript
       Supabase
       Vercel
       GitHub
-    Resultados
-      Resultados equivalentes
-      Menos tempo de execução
-      Boa usabilidade
-      Viabilidade econômica
+    Results
+      Equivalent results
+      Less execution time
+      Good usability
+      Economic feasibility
 ```
 
 <details>
-<summary><b>🎓 Sobre o trabalho</b></summary>
+<summary><b>🎓 About the work</b></summary>
 
-| Item | Informação |
+| Item | Information |
 |---|---|
-| Título | Plataforma web para automação dos processos de análise sensorial de produtos alimentícios |
-| Autores | Sarah Vieira de Andrade, Júlio César Moreira Pereira, Lucas Silva de Alencar, Mykaella Soares Dutra |
-| Orientador | Prof. Me. Glauco Rigolin |
-| Curso | Bacharelado em Engenharia de Controle e Automação |
-| Instituição | Faculdade Engenheiro Salvador Arena (FESA) — São Bernardo do Campo, SP |
-| Período indicado no artigo | 08 a 11 de junho de 2026 |
+| Title (translated) | Web platform for automating the sensory analysis processes of food products |
+| Original title | Plataforma web para automação dos processos de análise sensorial de produtos alimentícios |
+| Authors | Sarah Vieira de Andrade, Júlio César Moreira Pereira, Lucas Silva de Alencar, Mykaella Soares Dutra |
+| Advisor | Prof. Glauco Rigolin, M.Sc. |
+| Program | Bachelor's degree in Control and Automation Engineering |
+| Institution | Faculdade Engenheiro Salvador Arena (FESA), São Bernardo do Campo, SP, Brazil |
+| Period stated in the paper | June 8 to 11, 2026 |
 
 </details>
 
-## 🎯 Objetivos
+## 🎯 Goals
 
-O objetivo principal foi desenvolver uma plataforma web capaz de **automatizar e centralizar** as etapas de
-realização de análises sensoriais de alimentos. Entre os objetivos específicos, destacam-se:
+The main goal was to develop a web platform able to **automate and centralize** the steps for carrying out sensory
+analyses of food. The specific goals include:
 
-| | Objetivo específico |
+| | Specific goal |
 |---|---|
-| 🗂️ | Digitalizar e organizar a criação de análises sensoriais. |
-| ⚙️ | Facilitar a configuração dos métodos de teste. |
-| 🔀 | Automatizar o balanceamento e a identificação das amostras. |
-| 📝 | Disponibilizar formulários digitais para os participantes. |
-| 💾 | Coletar e armazenar as respostas de maneira estruturada. |
-| 📊 | Processar os dados obtidos nos experimentos. |
-| 📄 | Gerar resultados e relatórios automaticamente. |
-| ⏱️ | Reduzir tarefas manuais e o tempo necessário para executar os procedimentos. |
-| ⚖️ | Comparar os resultados da plataforma com métodos convencionais. |
-| 💰 | Avaliar a usabilidade e a viabilidade econômica da solução. |
+| 🗂️ | Digitize and organize the creation of sensory analyses. |
+| ⚙️ | Make it easier to configure the test methods. |
+| 🔀 | Automate sample balancing and identification. |
+| 📝 | Provide digital forms for the participants. |
+| 💾 | Collect and store responses in a structured way. |
+| 📊 | Process the data obtained in the experiments. |
+| 📄 | Generate results and reports automatically. |
+| ⏱️ | Reduce manual tasks and the time needed to run the procedures. |
+| ⚖️ | Compare the platform's results with conventional methods. |
+| 💰 | Assess the solution's usability and economic feasibility. |
 
-## ❓ Problema abordado
+## ❓ Problem addressed
 
-A análise sensorial é utilizada para avaliar características de produtos por meio das **percepções
-humanas**. Em alimentos, pode auxiliar na comparação de formulações, na identificação de diferenças entre
-amostras e na avaliação de características sensoriais.
+Sensory analysis is used to evaluate product characteristics through **human perception**. For food, it can help
+compare formulations, identify differences between samples and evaluate sensory characteristics.
 
-Entretanto, a execução dessas análises pode envolver diversas atividades manuais, como organização dos
-testes, balanceamento das amostras, aplicação de questionários, tabulação das respostas, realização de
-cálculos e elaboração de relatórios.
+However, running these analyses can involve many manual activities, such as organizing the tests, balancing the
+samples, applying questionnaires, tabulating the responses, performing calculations and writing reports.
 
 > [!WARNING]
-> Quando essas etapas são executadas com ferramentas desconectadas, o processo pode se tornar mais demorado e
-> sujeito a **erros de transcrição, inconsistências e retrabalho**.
+> When these steps are carried out with disconnected tools, the process can become slower and prone to
+> **transcription errors, inconsistencies and rework**.
 
-A plataforma apresentada no artigo busca solucionar esse problema por meio da integração das principais
-etapas em um sistema web.
+The platform presented in the paper seeks to solve this problem by integrating the main steps into a web system.
 
-## 💡 Solução proposta
+## 💡 Proposed solution
 
-Uma aplicação web que centraliza o fluxo de trabalho da análise sensorial, desde a configuração do
-experimento até a apresentação dos resultados.
+A web application that centralizes the sensory analysis workflow, from setting up the experiment to presenting the
+results.
 
-### 🔄 Fluxo geral de funcionamento
+### 🔄 General workflow
 
 ```mermaid
 flowchart LR
-    A["1. Criação da análise"] --> B["2. Definição do teste"]
-    B --> C["3. Organização das amostras"]
-    C --> D["4. Coleta de respostas"]
-    D --> E["5. Armazenamento"]
-    E --> F["6. Processamento dos dados"]
-    F --> G["7. Apresentação dos resultados"]
-    G --> H["8. Geração de relatórios"]
+    A["1. Analysis creation"] --> B["2. Test definition"]
+    B --> C["3. Sample organization"]
+    C --> D["4. Response collection"]
+    D --> E["5. Storage"]
+    E --> F["6. Data processing"]
+    F --> G["7. Results presentation"]
+    G --> H["8. Report generation"]
 ```
 
-| Etapa | Descrição |
+| Step | Description |
 |---|---|
-| 1. **Criação da análise** | Configuração do experimento e dos parâmetros necessários. |
-| 2. **Definição do teste** | Seleção e configuração do método de análise sensorial. |
-| 3. **Organização das amostras** | Realização do balanceamento e preparação das identificações. |
-| 4. **Coleta de respostas** | Disponibilização da interface digital para os participantes. |
-| 5. **Armazenamento** | Organização das respostas coletadas. |
-| 6. **Processamento dos dados** | Execução dos procedimentos de análise previstos no sistema. |
-| 7. **Apresentação dos resultados** | Disponibilização dos resultados processados. |
-| 8. **Geração de relatórios** | Consolidação das informações obtidas no experimento. |
+| 1. **Analysis creation** | Configuration of the experiment and the required parameters. |
+| 2. **Test definition** | Selection and configuration of the sensory analysis method. |
+| 3. **Sample organization** | Balancing and preparation of the sample codes. |
+| 4. **Response collection** | Digital interface made available to the participants. |
+| 5. **Storage** | Organization of the collected responses. |
+| 6. **Data processing** | Execution of the analysis procedures built into the system. |
+| 7. **Results presentation** | Delivery of the processed results. |
+| 8. **Report generation** | Consolidation of the information obtained in the experiment. |
 
-Esse fluxo reduz a necessidade de transferir manualmente informações entre diferentes ferramentas e
-favorece a padronização das atividades.
+This flow reduces the need to manually transfer information between different tools and helps standardize the
+activities.
 
 <details>
-<summary><b>🧭 Fluxograma funcional detalhado, conforme o artigo</b> (clique para expandir)</summary>
+<summary><b>🧭 Detailed functional flowchart, as described in the paper</b> (click to expand)</summary>
 
 ```mermaid
 flowchart TD
-    L["Login do pesquisador"] --> M["Minhas análises"]
-    M --> N["Nova análise: nome, tipo de teste e nível de significância"]
-    N --> CFG["Configuração dos parâmetros"]
-    CFG --> LIB{"Liberar a análise?"}
-    LIB -->|Não| FIM["Análise finalizada"]
-    LIB -->|Sim| PDF["PDF com balanceamento e instruções"]
-    PDF --> BAND["Montagem das bandejas"]
-    BAND --> TAB["Provadores respondem no tablet"]
-    TAB --> MIN{"Mínimo de 6 provadores?"}
-    MIN -->|Não| BAND
-    MIN -->|Sim| NOVA{"Nova avaliação?"}
-    NOVA -->|Sim| BLOCO["Novo bloco de balanceamento com mais 6 provadores"]
+    L["Researcher login"] --> M["My analyses"]
+    M --> N["New analysis: name, test type and significance level"]
+    N --> CFG["Parameter configuration"]
+    CFG --> LIB{"Release the analysis?"}
+    LIB -->|No| FIM["Analysis finished"]
+    LIB -->|Yes| PDF["PDF with balancing and instructions"]
+    PDF --> BAND["Tray assembly"]
+    BAND --> TAB["Panelists answer on the tablet"]
+    TAB --> MIN{"At least 6 panelists?"}
+    MIN -->|No| BAND
+    MIN -->|Yes| NOVA{"New evaluation?"}
+    NOVA -->|Yes| BLOCO["New balancing block with 6 more panelists"]
     BLOCO --> BAND
-    NOVA -->|Não| REL["Encerramento e relatórios automáticos"]
-    REL --> TRAVA["Dados bloqueados para alteração, apenas visualização"]
+    NOVA -->|No| REL["Closing and automatic reports"]
+    REL --> TRAVA["Data locked for editing, view only"]
 ```
 
 </details>
 
-## ✨ Funcionalidades
+## ✨ Features
 
-Com base na descrição do artigo, a plataforma contempla funcionalidades relacionadas a:
+Based on the paper's description, the platform includes features related to:
 
 <table>
   <tr>
     <td valign="top" width="50%">
 
-**🛠️ Preparação**
+**🛠️ Preparation**
 
-- Criação e configuração de análises sensoriais.
-- Organização e balanceamento de amostras.
-- Identificação das amostras utilizadas nos testes.
-- Coleta digital de respostas dos participantes.
-- Armazenamento estruturado das informações.
+- Creation and configuration of sensory analyses.
+- Sample organization and balancing.
+- Identification of the samples used in the tests.
+- Digital collection of participants' responses.
+- Structured storage of the information.
 
 </td>
     <td valign="top" width="50%">
 
-**📊 Processamento e resultados**
+**📊 Processing and results**
 
-- Processamento automatizado dos dados.
-- Aplicação de procedimentos estatísticos associados aos testes.
-- Apresentação dos resultados.
-- Geração de relatórios.
-- Comparação dos resultados com métodos convencionais.
+- Automated data processing.
+- Application of the statistical procedures associated with the tests.
+- Presentation of the results.
+- Report generation.
+- Comparison of the results with conventional methods.
 
 </td>
   </tr>
 </table>
 
 <details>
-<summary><b>🖥️ Detalhes da interface descritos no artigo</b></summary>
+<summary><b>🖥️ Interface details described in the paper</b></summary>
 
-| Recurso | Descrição |
+| Feature | Description |
 |---|---|
-| Tela de login | Dois tipos de acesso: **administrador** (configura e gerencia as análises) e **análise sensorial** (provador). Também dá acesso ao manual de utilização. |
-| Menu lateral | *Página Inicial*, *Minhas Análises*, *Manuais*, *Sobre o Projeto* e *Logout*. |
-| Nova análise | Botão **+ Nova Análise**: nome, tipo de teste e nível de significância. |
-| Modalidades de teste | Triangular direcional, triangular não direcional, pareada bilateral e pareada unilateral. |
-| Níveis de significância | 5%, 1%, 0,5% e 0,1%. |
-| Acompanhamento da análise | Geração do balanceamento, visualização do formulário, geração de relatórios e exportação em **CSV**; número de respostas e resultados preliminares em tempo real. |
-| Amostras | Códigos numéricos gerados automaticamente, sem possibilidade de alteração. |
+| Login screen | Two access types: **administrator** (configures and manages the analyses) and **sensory analysis** (panelist). It also links to the user manual. |
+| Side menu | *Home*, *My Analyses*, *Manuals*, *About the Project* and *Logout*. |
+| New analysis | **+ New Analysis** button: name, test type and significance level. |
+| Test methods | Directional triangle, non-directional triangle, two-sided paired and one-sided paired. |
+| Significance levels | 5%, 1%, 0.5% and 0.1%. |
+| Analysis tracking | Balancing generation, form preview, report generation and **CSV** export; number of responses and preliminary results in real time. |
+| Samples | Numeric codes generated automatically, which cannot be changed. |
 
 </details>
 
-O artigo também descreve testes envolvendo diferentes modalidades de análise sensorial. Para conhecer os
-detalhes de cada método e das respectivas telas, consulte o [PDF disponibilizado neste repositório](#-documento-completo).
+The paper also describes tests covering different sensory analysis methods. For details on each method and its
+screens, see the [PDF available in this repository](#-full-document).
 
-## 🧱 Arquitetura
+## 🧱 Architecture
 
-O artigo descreve uma aplicação web organizada em componentes de **frontend, backend e banco de dados**,
-com utilização de ferramentas como GitHub, Vercel e Supabase. De forma conceitual:
+The paper describes a web application organized into **frontend, backend and database** components, using tools
+such as GitHub, Vercel and Supabase. Conceptually:
 
 ```mermaid
 flowchart TD
-    U["👤 Usuário"] --> UI["🖥️ Interface Web<br/>HTML + CSS + JavaScript"]
-    UI --> R["⚙️ Recursos da Aplicação"]
-    R --- R1["Configuração dos testes"]
-    R --- R2["Organização das amostras"]
-    R --- R3["Coleta de respostas"]
-    R --- R4["Processamento dos dados"]
-    R --- R5["Geração de relatórios"]
-    R --> DB[("🗄️ Backend e Banco de Dados<br/>Supabase")]
-    DB --> A["Armazenamento e consulta das informações"]
+    U["👤 User"] --> UI["🖥️ Web interface<br/>HTML + CSS + JavaScript"]
+    UI --> R["⚙️ Application features"]
+    R --- R1["Test configuration"]
+    R --- R2["Sample organization"]
+    R --- R3["Response collection"]
+    R --- R4["Data processing"]
+    R --- R5["Report generation"]
+    R --> DB[("🗄️ Backend and database<br/>Supabase")]
+    DB --> A["Information storage and retrieval"]
 ```
 
-A publicação da aplicação está associada à utilização da **Vercel**, enquanto o **GitHub** oferece suporte à
-organização e ao versionamento dos arquivos:
+The application is published with **Vercel**, while **GitHub** supports file organization and version control:
 
 ```mermaid
 sequenceDiagram
     autonumber
-    participant Dev as Desenvolvedor (VS Code)
+    participant Dev as Developer (VS Code)
     participant GH as GitHub
     participant V as Vercel
-    participant App as Plataforma online
+    participant App as Online platform
     participant SB as Supabase
-    Dev->>GH: commit com a alteração
-    GH->>V: notifica a nova versão
-    V->>V: executa o build
-    V->>App: publica a nova versão
-    App->>SB: leitura e escrita via APIs
-    SB-->>App: dados das análises
+    Dev->>GH: commit with the change
+    GH->>V: notifies the new version
+    V->>V: runs the build
+    V->>App: publishes the new version
+    App->>SB: reads and writes via APIs
+    SB-->>App: analysis data
 ```
 
 > [!NOTE]
-> Os esquemas representam uma **visão conceitual** do sistema, e não um diagrama técnico completo de todos
-> os componentes internos.
+> The diagrams show a **conceptual view** of the system, not a complete technical diagram of every internal
+> component.
 
-### 🧰 Tecnologias utilizadas
+### 🧰 Technologies used
 
-| Tecnologia | Aplicação no projeto |
+| Technology | Use in the project |
 |---|---|
-| **HTML5** | Estruturação do conteúdo das páginas. |
-| **CSS3** | Apresentação visual e estilização da interface. |
-| **JavaScript** | Implementação de comportamentos e interações da aplicação. |
-| **Supabase** | Plataforma utilizada para dar suporte aos recursos de backend e banco de dados (baseada em PostgreSQL, segundo o artigo). Sua função específica na arquitetura deve ser compreendida em conjunto com a implementação descrita no artigo. |
-| **Vercel** | Publicação e hospedagem de aplicações web, utilizada no contexto do desenvolvimento apresentado. |
-| **GitHub** | Hospedagem de repositórios, organização dos arquivos do projeto, controle de versões e colaboração. |
-| **VS Code** | Ambiente de desenvolvimento citado no artigo. |
+| **HTML5** | Structuring the page content. |
+| **CSS3** | Visual presentation and interface styling. |
+| **JavaScript** | Implementing the application's behavior and interactions. |
+| **Supabase** | Platform supporting the backend and database features (based on PostgreSQL, according to the paper). Its specific role in the architecture should be read together with the implementation described in the paper. |
+| **Vercel** | Publishing and hosting web applications, used in the development context presented. |
+| **GitHub** | Repository hosting, project file organization, version control and collaboration. |
+| **VS Code** | Development environment mentioned in the paper. |
 
 > [!TIP]
-> Os badges identificam as tecnologias e ferramentas mencionadas no trabalho. A descrição detalhada de sua
-> implementação deve ser consultada no artigo original.
+> The badges identify the technologies and tools mentioned in the work. For a detailed description of their
+> implementation, see the original paper.
 
-## 📈 Validação e resultados
+## 📈 Validation and results
 
-Foram realizados testes práticos para verificar o funcionamento da plataforma e comparar os resultados com
-métodos convencionais utilizados em ambiente acadêmico. Os resultados apresentados indicaram que:
+Practical tests were run to verify how the platform works and to compare its results with conventional methods
+used in an academic setting. The results indicated that:
 
-- ✅ A plataforma **reproduziu corretamente** os resultados obtidos pelos métodos de comparação utilizados nos
-  testes descritos.
-- ⚡ A criação de uma análise por um usuário sem experiência prévia ocorreu em **aproximadamente dois
-  minutos** no cenário apresentado.
-- 👥 Foram realizados testes de usabilidade com a participação de **26 voluntários**.
-- 👍 Os participantes demonstraram aceitação da ferramenta e indicaram interesse em utilizá-la em atividades
-  práticas de análise sensorial.
-- ⏱️ Houve redução do tempo necessário para executar etapas como balanceamento, tabulação e geração de
-  relatórios.
+- ✅ The platform **correctly reproduced** the results obtained with the comparison methods used in the tests
+  described.
+- ⚡ A user with no prior experience created an analysis in **about two minutes** in the scenario presented.
+- 👥 Usability tests were carried out with **26 volunteers**.
+- 👍 Participants showed acceptance of the tool and expressed interest in using it in practical sensory analysis
+  activities.
+- ⏱️ The time needed for steps such as balancing, tabulation and report generation was reduced.
 
-### ⏱️ Redução do tempo de execução
+### ⏱️ Reduction in execution time
 
-No cenário comparativo apresentado no artigo (análise com 40 provadores, sem contar o tempo de login), o
-tempo total passou de **3 horas e 50 minutos** para **2 horas e 5 minutos**.
+In the comparative scenario presented in the paper (an analysis with 40 panelists, not counting login time), the
+total time went from **3 hours and 50 minutes** to **2 hours and 5 minutes**.
 
-| Indicador | Resultado |
+| Indicator | Result |
 |---|---:|
-| Tempo pelo método de comparação | 3 h 50 min |
-| Tempo com a plataforma | 2 h 05 min |
-| Tempo economizado | 1 h 45 min |
-| Redução percentual reportada | **45,65%** |
+| Time with the comparison method | 3 h 50 min |
+| Time with the platform | 2 h 05 min |
+| Time saved | 1 h 45 min |
+| Reported percentage reduction | **45.65%** |
 
 ```mermaid
 xychart-beta
-    title "Tempo total no cenário comparativo, em minutos"
-    x-axis ["Método de comparação", "Com a plataforma"]
-    y-axis "Minutos" 0 --> 240
+    title "Total time in the comparative scenario, in minutes"
+    x-axis ["Comparison method", "With the platform"]
+    y-axis "Minutes" 0 --> 240
     bar [230, 125]
 ```
 
 > [!IMPORTANT]
-> Esses valores correspondem ao cenário experimental descrito pelos autores e **não representam uma garantia
-> de desempenho** em qualquer contexto de utilização.
+> These values correspond to the experimental scenario described by the authors and **do not represent a
+> performance guarantee** in every context of use.
 
-## 💰 Viabilidade econômica
+## 💰 Economic feasibility
 
-O trabalho também contempla uma análise de viabilidade econômica, considerando estimativas de mão de obra,
-despesas operacionais, investimento inicial e projeções financeiras. Essa análise busca avaliar o potencial
-de aplicação da plataforma em contextos acadêmicos e profissionais.
+The work also includes an economic feasibility analysis, considering estimates of labor, operating expenses,
+initial investment and financial projections. This analysis assesses the platform's potential for use in academic
+and professional contexts.
 
 ```mermaid
 pie showData
-    title Investimento inicial estimado no artigo, em reais
-    "Desenvolvedor web" : 26400
-    "Registro de marca" : 5000
-    "Conformidade jurídica LGPD" : 5000
-    "Capital de giro inicial" : 5000
-    "Especialista em análise sensorial" : 3600
-    "Documentos técnicos" : 750
+    title Initial investment estimated in the paper, in Brazilian reais (BRL)
+    "Web developer" : 26400
+    "Trademark registration" : 5000
+    "LGPD legal compliance" : 5000
+    "Initial working capital" : 5000
+    "Sensory analysis specialist" : 3600
+    "Technical documents" : 750
 ```
 
 <details>
-<summary><b>📑 Principais números do estudo</b></summary>
+<summary><b>📑 Main figures from the study</b></summary>
 
-| Item | Valor reportado no artigo |
+| Item | Value reported in the paper |
 |---|---|
-| Custo de desenvolvimento (mão de obra) | R$ 30.750,00 |
-| Investimento inicial total | R$ 45.750,00 |
-| Custos e despesas mensais estimados | R$ 849,03 |
-| Assinatura anual considerada por cliente | R$ 5.000,00 |
-| Taxa Mínima de Atratividade (TMA) | 18% ao ano |
-| VPL / TIR / payback — cenário sem funcionário | R$ 268.260,38 / 74,33% / 2 anos e 7 meses |
-| VPL / TIR / payback — cenário com funcionário | R$ 76.748,39 / 30,39% / 6 anos e 11 meses |
+| Development cost (labor) | BRL 30,750.00 |
+| Total initial investment | BRL 45,750.00 |
+| Estimated monthly costs and expenses | BRL 849.03 |
+| Annual subscription considered per customer | BRL 5,000.00 |
+| Minimum Attractive Rate of Return (MARR) | 18% per year |
+| NPV / IRR / payback, scenario without an employee | BRL 268,260.38 / 74.33% / 2 years and 7 months |
+| NPV / IRR / payback, scenario with an employee | BRL 76,748.39 / 30.39% / 6 years and 11 months |
 
 </details>
 
 > [!NOTE]
-> Os valores e indicadores econômicos devem ser interpretados conforme as **premissas utilizadas no estudo**.
-> Para consultar as tabelas e os cálculos completos, utilize o artigo original em PDF.
+> The economic values and indicators should be read according to the **assumptions used in the study**. For the
+> complete tables and calculations, see the original paper in PDF.
 
-## 🤖 Relação com Engenharia de Controle e Automação
+## 🤖 Connection to Control and Automation Engineering
 
-O projeto apresenta relação com a Engenharia de Controle e Automação por meio da análise e melhoria de
-processos, da padronização de procedimentos e da automação de tarefas repetitivas. Embora a solução seja
-baseada em software e não dependa de equipamentos físicos para representar seu fluxo principal, seus
-conceitos estão associados a competências importantes da engenharia:
+The project connects to Control and Automation Engineering through process analysis and improvement, procedure
+standardization and the automation of repetitive tasks. Although the solution is software-based and does not
+depend on physical equipment for its main flow, its concepts relate to key engineering skills:
 
-| | Competência |
+| | Skill |
 |---|---|
-| 🗺️ | Mapeamento e organização de processos. |
-| 🔍 | Identificação de atividades manuais e oportunidades de melhoria. |
-| ⚙️ | Automação de etapas operacionais. |
-| 📏 | Padronização de procedimentos. |
-| ♻️ | Redução de retrabalho. |
-| 📈 | Avaliação de desempenho e eficiência. |
-| ✅ | Validação de uma solução por meio de testes. |
+| 🗺️ | Process mapping and organization. |
+| 🔍 | Identification of manual activities and improvement opportunities. |
+| ⚙️ | Automation of operational steps. |
+| 📏 | Procedure standardization. |
+| ♻️ | Rework reduction. |
+| 📈 | Performance and efficiency assessment. |
+| ✅ | Validation of a solution through testing. |
 
-A plataforma demonstra como princípios de automação podem ser aplicados a processos experimentais e
-administrativos por meio de tecnologias digitais.
+The platform shows how automation principles can be applied to experimental and administrative processes through
+digital technologies.
 
-## 📊 Relação com Ciência de Dados
+## 📊 Connection to Data Science
 
-A solução também se relaciona com Ciência de Dados, principalmente nas etapas de coleta, armazenamento,
-organização e processamento das respostas obtidas nos experimentos.
+The solution also relates to Data Science, mainly in the steps of collecting, storing, organizing and processing
+the responses obtained in the experiments.
 
 ```mermaid
 flowchart LR
-    A["📝 Entrada de dados<br/>por formulários"] --> B["🗄️ Estruturação e<br/>armazenamento"]
-    B --> C["⚙️ Processamento dos<br/>dados coletados"]
-    C --> D["📐 Métodos estatísticos<br/>dos testes"]
-    D --> E["📊 Consolidação e<br/>apresentação"]
-    E --> F["📄 Relatórios para<br/>interpretação"]
+    A["📝 Data entry<br/>through forms"] --> B["🗄️ Structuring and<br/>storage"]
+    B --> C["⚙️ Processing of the<br/>collected data"]
+    C --> D["📐 Statistical methods<br/>of the tests"]
+    D --> E["📊 Consolidation and<br/>presentation"]
+    E --> F["📄 Reports for<br/>interpretation"]
 ```
 
-Essas atividades demonstram a importância da qualidade dos dados, da padronização dos procedimentos e da
-automação do processamento para a obtenção de resultados consistentes.
+These activities show the importance of data quality, procedure standardization and automated processing for
+obtaining consistent results.
 
-## 🌍 Aplicações potenciais
+## 🌍 Potential applications
 
-A proposta possui potencial de utilização em diferentes contextos, conforme as necessidades de cada
-organização:
+The proposal has potential for use in different contexts, according to each organization's needs:
 
-- 🏫 Instituições de ensino e laboratórios acadêmicos.
-- 🍽️ Atividades práticas de análise sensorial.
-- ⚖️ Estudos comparativos de produtos alimentícios.
-- 🔬 Pesquisas relacionadas ao desenvolvimento de produtos.
-- 🏭 Ambientes profissionais que realizam avaliações sensoriais.
-- 🧪 Processos experimentais que necessitam de coleta estruturada e processamento de respostas.
+- 🏫 Educational institutions and academic laboratories.
+- 🍽️ Practical sensory analysis activities.
+- ⚖️ Comparative studies of food products.
+- 🔬 Research related to product development.
+- 🏭 Professional environments that carry out sensory evaluations.
+- 🧪 Experimental processes that require structured collection and processing of responses.
 
-A adequação a cada contexto depende dos requisitos técnicos, dos métodos de análise utilizados e das
-condições de implantação.
+The fit for each context depends on the technical requirements, the analysis methods used and the deployment
+conditions.
 
-## 📄 Documento completo
+## 📄 Full document
 
-**Documento principal:** [📥 Acessar o artigo completo em PDF](PFC%20-%20Plataforma%20web%20para%20automa%C3%A7%C3%A3o%20dos%20processos%20de%20an%C3%A1lise%20sensorial%20de%20produtos%20aliment%C3%ADcios.pdf)
+**Main document:** [📥 Open the full paper in PDF (in Portuguese)](PFC%20-%20Plataforma%20web%20para%20automa%C3%A7%C3%A3o%20dos%20processos%20de%20an%C3%A1lise%20sensorial%20de%20produtos%20aliment%C3%ADcios.pdf)
 
-## 📁 Estrutura do Repositório
+## 📁 Repository Structure
 
 ```text
 PlataformaWeb-AnaliseSensorial/
 ├── PFC - Plataforma web para automação dos processos de análise sensorial de produtos alimentícios.pdf
-│                               # artigo completo do TCC
-└── README.md                   # esta apresentação
+│                               # full thesis paper (Portuguese)
+├── README.md                   # this page (English)
+└── README.pt-BR.md             # this page (Portuguese)
 ```
 
 ---
 
 <p align="center">
-  <b>Categoria:</b> Engenharia de Controle e Automação · Desenvolvimento Web · Automação de Processos ·
-  Análise de Dados · Análise Sensorial
+  <b>Category:</b> Control and Automation Engineering · Web Development · Process Automation ·
+  Data Analysis · Sensory Analysis
 </p>
 
 <p align="center">
-  <b>Projeto acadêmico que integra desenvolvimento web, automação de processos e análise de dados para tornar
-  a análise sensorial de alimentos mais rápida, padronizada e confiável.</b>
+  <b>Academic project that combines web development, process automation and data analysis to make the sensory
+  analysis of food faster, more standardized and more reliable.</b>
+</p>
+
+<p align="center">
+  🌐 <a href="README.pt-BR.md">Ler esta página em português</a>
 </p>
