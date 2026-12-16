@@ -8,7 +8,12 @@
 
 ---
 
-# Plataforma Web para Automação da Análise Sensorial de Alimentos
+<img width="100%" src="docs/img/as_pt_hero.svg" alt="Análise Sensorial"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=820&lines=Um+%C3%BAnico+ambiente%2C+sem+planilhas%3BRespostas+coletadas+e+processadas+sozinhas%3B45%2C65%25+menos+tempo+no+comparativo%3BAn%C3%A1lise+criada+em+cerca+de+2+minutos" alt=""/>
+</p>
+
 
 <p align="center">
   <a href="https://github.com/jcesarmph-ui/DataAnalytics"><img src="https://img.shields.io/badge/Análise%20de%20Dados-2F80ED?style=for-the-badge" alt="Área: Análise de Dados"/></a>
@@ -52,6 +57,8 @@
 
 ---
 
+<img width="100%" src="docs/img/as_pt_sec_1.svg" alt=""/>
+
 ## 📌 Visão Geral
 
 A proposta consiste em reunir, em **um único ambiente digital**, etapas que tradicionalmente podem exigir
@@ -75,35 +82,9 @@ demonstrando como ferramentas digitais podem contribuir para a eficiência de at
 > Este repositório reúne a **documentação do trabalho** (artigo completo em PDF). O código-fonte da
 > plataforma não faz parte deste repositório.
 
-```mermaid
-mindmap
-  root((Análise Sensorial Web))
-    Problema
-      Formulários e planilhas
-      Tabulação manual
-      Erros de transcrição
-      Retrabalho
-    Solução
-      Criação da análise
-      Balanceamento das amostras
-      Coleta digital de respostas
-      Relatórios automáticos
-    Testes sensoriais
-      Triangular direcional
-      Triangular não direcional
-      Pareada bilateral
-      Pareada unilateral
-    Tecnologias
-      HTML CSS JavaScript
-      Supabase
-      Vercel
-      GitHub
-    Resultados
-      Resultados equivalentes
-      Menos tempo de execução
-      Boa usabilidade
-      Viabilidade econômica
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_1.svg" alt="Diagrama 1"/>
+</p>
 
 <details>
 <summary><b>🎓 Sobre o trabalho</b></summary>
@@ -118,6 +99,8 @@ mindmap
 | Período indicado no artigo | 08 a 11 de junho de 2026 |
 
 </details>
+
+<img width="100%" src="docs/img/as_pt_sec_2.svg" alt=""/>
 
 ## 🎯 Objetivos
 
@@ -137,6 +120,8 @@ realização de análises sensoriais de alimentos. Entre os objetivos específic
 | ⚖️ | Comparar os resultados da plataforma com métodos convencionais. |
 | 💰 | Avaliar a usabilidade e a viabilidade econômica da solução. |
 
+<img width="100%" src="docs/img/as_pt_sec_3.svg" alt=""/>
+
 ## ❓ Problema abordado
 
 A análise sensorial é utilizada para avaliar características de produtos por meio das **percepções
@@ -154,6 +139,8 @@ cálculos e elaboração de relatórios.
 A plataforma apresentada no artigo busca solucionar esse problema por meio da integração das principais
 etapas em um sistema web.
 
+<img width="100%" src="docs/img/as_pt_sec_4.svg" alt=""/>
+
 ## 💡 Solução proposta
 
 Uma aplicação web que centraliza o fluxo de trabalho da análise sensorial, desde a configuração do
@@ -161,16 +148,9 @@ experimento até a apresentação dos resultados.
 
 ### 🔄 Fluxo geral de funcionamento
 
-```mermaid
-flowchart LR
-    A["1. Criação da análise"] --> B["2. Definição do teste"]
-    B --> C["3. Organização das amostras"]
-    C --> D["4. Coleta de respostas"]
-    D --> E["5. Armazenamento"]
-    E --> F["6. Processamento dos dados"]
-    F --> G["7. Apresentação dos resultados"]
-    G --> H["8. Geração de relatórios"]
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_2.svg" alt="Diagrama 2"/>
+</p>
 
 | Etapa | Descrição |
 |---|---|
@@ -189,26 +169,13 @@ favorece a padronização das atividades.
 <details>
 <summary><b>🧭 Fluxograma funcional detalhado, conforme o artigo</b> (clique para expandir)</summary>
 
-```mermaid
-flowchart TD
-    L["Login do pesquisador"] --> M["Minhas análises"]
-    M --> N["Nova análise: nome, tipo de teste e nível de significância"]
-    N --> CFG["Configuração dos parâmetros"]
-    CFG --> LIB{"Liberar a análise?"}
-    LIB -->|Não| FIM["Análise finalizada"]
-    LIB -->|Sim| PDF["PDF com balanceamento e instruções"]
-    PDF --> BAND["Montagem das bandejas"]
-    BAND --> TAB["Provadores respondem no tablet"]
-    TAB --> MIN{"Mínimo de 6 provadores?"}
-    MIN -->|Não| BAND
-    MIN -->|Sim| NOVA{"Nova avaliação?"}
-    NOVA -->|Sim| BLOCO["Novo bloco de balanceamento com mais 6 provadores"]
-    BLOCO --> BAND
-    NOVA -->|Não| REL["Encerramento e relatórios automáticos"]
-    REL --> TRAVA["Dados bloqueados para alteração, apenas visualização"]
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_3.svg" alt="Diagrama 3"/>
+</p>
 
 </details>
+
+<img width="100%" src="docs/img/as_pt_sec_5.svg" alt=""/>
 
 ## ✨ Funcionalidades
 
@@ -259,42 +226,23 @@ Com base na descrição do artigo, a plataforma contempla funcionalidades relaci
 O artigo também descreve testes envolvendo diferentes modalidades de análise sensorial. Para conhecer os
 detalhes de cada método e das respectivas telas, consulte o [PDF disponibilizado neste repositório](#-documento-completo).
 
+<img width="100%" src="docs/img/as_pt_sec_6.svg" alt=""/>
+
 ## 🧱 Arquitetura
 
 O artigo descreve uma aplicação web organizada em componentes de **frontend, backend e banco de dados**,
 com utilização de ferramentas como GitHub, Vercel e Supabase. De forma conceitual:
 
-```mermaid
-flowchart TD
-    U["👤 Usuário"] --> UI["🖥️ Interface Web<br/>HTML + CSS + JavaScript"]
-    UI --> R["⚙️ Recursos da Aplicação"]
-    R --- R1["Configuração dos testes"]
-    R --- R2["Organização das amostras"]
-    R --- R3["Coleta de respostas"]
-    R --- R4["Processamento dos dados"]
-    R --- R5["Geração de relatórios"]
-    R --> DB[("🗄️ Backend e Banco de Dados<br/>Supabase")]
-    DB --> A["Armazenamento e consulta das informações"]
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_4.svg" alt="Diagrama 4"/>
+</p>
 
 A publicação da aplicação está associada à utilização da **Vercel**, enquanto o **GitHub** oferece suporte à
 organização e ao versionamento dos arquivos:
 
-```mermaid
-sequenceDiagram
-    autonumber
-    participant Dev as Desenvolvedor (VS Code)
-    participant GH as GitHub
-    participant V as Vercel
-    participant App as Plataforma online
-    participant SB as Supabase
-    Dev->>GH: commit com a alteração
-    GH->>V: notifica a nova versão
-    V->>V: executa o build
-    V->>App: publica a nova versão
-    App->>SB: leitura e escrita via APIs
-    SB-->>App: dados das análises
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_5.svg" alt="Diagrama 5"/>
+</p>
 
 > [!NOTE]
 > Os esquemas representam uma **visão conceitual** do sistema, e não um diagrama técnico completo de todos
@@ -315,6 +263,8 @@ sequenceDiagram
 > [!TIP]
 > Os badges identificam as tecnologias e ferramentas mencionadas no trabalho. A descrição detalhada de sua
 > implementação deve ser consultada no artigo original.
+
+<img width="100%" src="docs/img/as_pt_sec_7.svg" alt=""/>
 
 ## 📈 Validação e resultados
 
@@ -343,17 +293,15 @@ tempo total passou de **3 horas e 50 minutos** para **2 horas e 5 minutos**.
 | Tempo economizado | 1 h 45 min |
 | Redução percentual reportada | **45,65%** |
 
-```mermaid
-xychart-beta
-    title "Tempo total no cenário comparativo, em minutos"
-    x-axis ["Método de comparação", "Com a plataforma"]
-    y-axis "Minutos" 0 --> 240
-    bar [230, 125]
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_6.svg" alt="Diagrama 6"/>
+</p>
 
 > [!IMPORTANT]
 > Esses valores correspondem ao cenário experimental descrito pelos autores e **não representam uma garantia
 > de desempenho** em qualquer contexto de utilização.
+
+<img width="100%" src="docs/img/as_pt_sec_8.svg" alt=""/>
 
 ## 💰 Viabilidade econômica
 
@@ -361,16 +309,9 @@ O trabalho também contempla uma análise de viabilidade econômica, considerand
 despesas operacionais, investimento inicial e projeções financeiras. Essa análise busca avaliar o potencial
 de aplicação da plataforma em contextos acadêmicos e profissionais.
 
-```mermaid
-pie showData
-    title Investimento inicial estimado no artigo, em reais
-    "Desenvolvedor web" : 26400
-    "Registro de marca" : 5000
-    "Conformidade jurídica LGPD" : 5000
-    "Capital de giro inicial" : 5000
-    "Especialista em análise sensorial" : 3600
-    "Documentos técnicos" : 750
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_7.svg" alt="Diagrama 7"/>
+</p>
 
 <details>
 <summary><b>📑 Principais números do estudo</b></summary>
@@ -390,6 +331,8 @@ pie showData
 > [!NOTE]
 > Os valores e indicadores econômicos devem ser interpretados conforme as **premissas utilizadas no estudo**.
 > Para consultar as tabelas e os cálculos completos, utilize o artigo original em PDF.
+
+<img width="100%" src="docs/img/as_pt_sec_9.svg" alt=""/>
 
 ## 🤖 Relação com Engenharia de Controle e Automação
 
@@ -411,22 +354,21 @@ conceitos estão associados a competências importantes da engenharia:
 A plataforma demonstra como princípios de automação podem ser aplicados a processos experimentais e
 administrativos por meio de tecnologias digitais.
 
+<img width="100%" src="docs/img/as_pt_sec_10.svg" alt=""/>
+
 ## 📊 Relação com Ciência de Dados
 
 A solução também se relaciona com Ciência de Dados, principalmente nas etapas de coleta, armazenamento,
 organização e processamento das respostas obtidas nos experimentos.
 
-```mermaid
-flowchart LR
-    A["📝 Entrada de dados<br/>por formulários"] --> B["🗄️ Estruturação e<br/>armazenamento"]
-    B --> C["⚙️ Processamento dos<br/>dados coletados"]
-    C --> D["📐 Métodos estatísticos<br/>dos testes"]
-    D --> E["📊 Consolidação e<br/>apresentação"]
-    E --> F["📄 Relatórios para<br/>interpretação"]
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_8.svg" alt="Diagrama 8"/>
+</p>
 
 Essas atividades demonstram a importância da qualidade dos dados, da padronização dos procedimentos e da
 automação do processamento para a obtenção de resultados consistentes.
+
+<img width="100%" src="docs/img/as_pt_sec_11.svg" alt=""/>
 
 ## 🌍 Aplicações potenciais
 
@@ -443,9 +385,13 @@ organização:
 A adequação a cada contexto depende dos requisitos técnicos, dos métodos de análise utilizados e das
 condições de implantação.
 
+<img width="100%" src="docs/img/as_pt_sec_12.svg" alt=""/>
+
 ## 📄 Documento completo
 
 **Documento principal:** [📥 Acessar o artigo completo em PDF](PFC%20-%20Plataforma%20web%20para%20automa%C3%A7%C3%A3o%20dos%20processos%20de%20an%C3%A1lise%20sensorial%20de%20produtos%20aliment%C3%ADcios.pdf)
+
+<img width="100%" src="docs/img/as_pt_sec_13.svg" alt=""/>
 
 ## 📁 Estrutura do Repositório
 
@@ -470,4 +416,8 @@ PlataformaWeb-AnaliseSensorial/
 
 <p align="center">
   🌐 <a href="README.md">Read this page in English</a>
+</p>
+
+<p align="center">
+  <img width="100%" src="docs/img/as_rodape.svg" alt=""/>
 </p>

@@ -8,7 +8,12 @@
 
 ---
 
-# Web Platform for Automating Sensory Analysis of Food
+<img width="100%" src="docs/img/as_en_hero.svg" alt="Sensory Analysis"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=820&lines=One+environment%2C+no+spreadsheets%3BAnswers+collected+and+processed+automatically%3B45.65%25+less+time+in+the+comparison%3BCreated+in+about+2+minutes" alt=""/>
+</p>
+
 
 <p align="center">
   <a href="https://github.com/jcesarmph-ui/DataAnalytics"><img src="https://img.shields.io/badge/Data%20Analysis-2F80ED?style=for-the-badge" alt="Area: Data Analysis"/></a>
@@ -51,6 +56,8 @@
 
 ---
 
+<img width="100%" src="docs/img/as_en_sec_1.svg" alt=""/>
+
 ## 📌 Overview
 
 The proposal brings together, in **a single digital environment**, steps that traditionally may require forms,
@@ -73,35 +80,9 @@ tools can make experimental activities more efficient.
 > This repository contains the **documentation of the work** (full paper in PDF, written in Portuguese). The
 > platform's source code is not part of this repository.
 
-```mermaid
-mindmap
-  root((Web Sensory Analysis))
-    Problem
-      Forms and spreadsheets
-      Manual tabulation
-      Transcription errors
-      Rework
-    Solution
-      Analysis creation
-      Sample balancing
-      Digital response collection
-      Automatic reports
-    Sensory tests
-      Directional triangle
-      Non-directional triangle
-      Two-sided paired
-      One-sided paired
-    Technologies
-      HTML CSS JavaScript
-      Supabase
-      Vercel
-      GitHub
-    Results
-      Equivalent results
-      Less execution time
-      Good usability
-      Economic feasibility
-```
+<p align="center">
+  <img src="docs/img/mm_README_1.svg" alt="Diagram 1"/>
+</p>
 
 <details>
 <summary><b>🎓 About the work</b></summary>
@@ -117,6 +98,8 @@ mindmap
 | Period stated in the paper | June 8 to 11, 2026 |
 
 </details>
+
+<img width="100%" src="docs/img/as_en_sec_2.svg" alt=""/>
 
 ## 🎯 Goals
 
@@ -136,6 +119,8 @@ analyses of food. The specific goals include:
 | ⚖️ | Compare the platform's results with conventional methods. |
 | 💰 | Assess the solution's usability and economic feasibility. |
 
+<img width="100%" src="docs/img/as_en_sec_3.svg" alt=""/>
+
 ## ❓ Problem addressed
 
 Sensory analysis is used to evaluate product characteristics through **human perception**. For food, it can help
@@ -150,6 +135,8 @@ samples, applying questionnaires, tabulating the responses, performing calculati
 
 The platform presented in the paper seeks to solve this problem by integrating the main steps into a web system.
 
+<img width="100%" src="docs/img/as_en_sec_4.svg" alt=""/>
+
 ## 💡 Proposed solution
 
 A web application that centralizes the sensory analysis workflow, from setting up the experiment to presenting the
@@ -157,16 +144,9 @@ results.
 
 ### 🔄 General workflow
 
-```mermaid
-flowchart LR
-    A["1. Analysis creation"] --> B["2. Test definition"]
-    B --> C["3. Sample organization"]
-    C --> D["4. Response collection"]
-    D --> E["5. Storage"]
-    E --> F["6. Data processing"]
-    F --> G["7. Results presentation"]
-    G --> H["8. Report generation"]
-```
+<p align="center">
+  <img src="docs/img/mm_README_2.svg" alt="Diagram 2"/>
+</p>
 
 | Step | Description |
 |---|---|
@@ -185,26 +165,13 @@ activities.
 <details>
 <summary><b>🧭 Detailed functional flowchart, as described in the paper</b> (click to expand)</summary>
 
-```mermaid
-flowchart TD
-    L["Researcher login"] --> M["My analyses"]
-    M --> N["New analysis: name, test type and significance level"]
-    N --> CFG["Parameter configuration"]
-    CFG --> LIB{"Release the analysis?"}
-    LIB -->|No| FIM["Analysis finished"]
-    LIB -->|Yes| PDF["PDF with balancing and instructions"]
-    PDF --> BAND["Tray assembly"]
-    BAND --> TAB["Panelists answer on the tablet"]
-    TAB --> MIN{"At least 6 panelists?"}
-    MIN -->|No| BAND
-    MIN -->|Yes| NOVA{"New evaluation?"}
-    NOVA -->|Yes| BLOCO["New balancing block with 6 more panelists"]
-    BLOCO --> BAND
-    NOVA -->|No| REL["Closing and automatic reports"]
-    REL --> TRAVA["Data locked for editing, view only"]
-```
+<p align="center">
+  <img src="docs/img/mm_README_3.svg" alt="Diagram 3"/>
+</p>
 
 </details>
+
+<img width="100%" src="docs/img/as_en_sec_5.svg" alt=""/>
 
 ## ✨ Features
 
@@ -255,41 +222,22 @@ Based on the paper's description, the platform includes features related to:
 The paper also describes tests covering different sensory analysis methods. For details on each method and its
 screens, see the [PDF available in this repository](#-full-document).
 
+<img width="100%" src="docs/img/as_en_sec_6.svg" alt=""/>
+
 ## 🧱 Architecture
 
 The paper describes a web application organized into **frontend, backend and database** components, using tools
 such as GitHub, Vercel and Supabase. Conceptually:
 
-```mermaid
-flowchart TD
-    U["👤 User"] --> UI["🖥️ Web interface<br/>HTML + CSS + JavaScript"]
-    UI --> R["⚙️ Application features"]
-    R --- R1["Test configuration"]
-    R --- R2["Sample organization"]
-    R --- R3["Response collection"]
-    R --- R4["Data processing"]
-    R --- R5["Report generation"]
-    R --> DB[("🗄️ Backend and database<br/>Supabase")]
-    DB --> A["Information storage and retrieval"]
-```
+<p align="center">
+  <img src="docs/img/mm_README_4.svg" alt="Diagram 4"/>
+</p>
 
 The application is published with **Vercel**, while **GitHub** supports file organization and version control:
 
-```mermaid
-sequenceDiagram
-    autonumber
-    participant Dev as Developer (VS Code)
-    participant GH as GitHub
-    participant V as Vercel
-    participant App as Online platform
-    participant SB as Supabase
-    Dev->>GH: commit with the change
-    GH->>V: notifies the new version
-    V->>V: runs the build
-    V->>App: publishes the new version
-    App->>SB: reads and writes via APIs
-    SB-->>App: analysis data
-```
+<p align="center">
+  <img src="docs/img/mm_README_5.svg" alt="Diagram 5"/>
+</p>
 
 > [!NOTE]
 > The diagrams show a **conceptual view** of the system, not a complete technical diagram of every internal
@@ -310,6 +258,8 @@ sequenceDiagram
 > [!TIP]
 > The badges identify the technologies and tools mentioned in the work. For a detailed description of their
 > implementation, see the original paper.
+
+<img width="100%" src="docs/img/as_en_sec_7.svg" alt=""/>
 
 ## 📈 Validation and results
 
@@ -336,17 +286,15 @@ total time went from **3 hours and 50 minutes** to **2 hours and 5 minutes**.
 | Time saved | 1 h 45 min |
 | Reported percentage reduction | **45.65%** |
 
-```mermaid
-xychart-beta
-    title "Total time in the comparative scenario, in minutes"
-    x-axis ["Comparison method", "With the platform"]
-    y-axis "Minutes" 0 --> 240
-    bar [230, 125]
-```
+<p align="center">
+  <img src="docs/img/mm_README_6.svg" alt="Diagram 6"/>
+</p>
 
 > [!IMPORTANT]
 > These values correspond to the experimental scenario described by the authors and **do not represent a
 > performance guarantee** in every context of use.
+
+<img width="100%" src="docs/img/as_en_sec_8.svg" alt=""/>
 
 ## 💰 Economic feasibility
 
@@ -354,16 +302,9 @@ The work also includes an economic feasibility analysis, considering estimates o
 initial investment and financial projections. This analysis assesses the platform's potential for use in academic
 and professional contexts.
 
-```mermaid
-pie showData
-    title Initial investment estimated in the paper, in Brazilian reais (BRL)
-    "Web developer" : 26400
-    "Trademark registration" : 5000
-    "LGPD legal compliance" : 5000
-    "Initial working capital" : 5000
-    "Sensory analysis specialist" : 3600
-    "Technical documents" : 750
-```
+<p align="center">
+  <img src="docs/img/mm_README_7.svg" alt="Diagram 7"/>
+</p>
 
 <details>
 <summary><b>📑 Main figures from the study</b></summary>
@@ -384,6 +325,8 @@ pie showData
 > The economic values and indicators should be read according to the **assumptions used in the study**. For the
 > complete tables and calculations, see the original paper in PDF.
 
+<img width="100%" src="docs/img/as_en_sec_9.svg" alt=""/>
+
 ## 🤖 Connection to Control and Automation Engineering
 
 The project connects to Control and Automation Engineering through process analysis and improvement, procedure
@@ -403,22 +346,21 @@ depend on physical equipment for its main flow, its concepts relate to key engin
 The platform shows how automation principles can be applied to experimental and administrative processes through
 digital technologies.
 
+<img width="100%" src="docs/img/as_en_sec_10.svg" alt=""/>
+
 ## 📊 Connection to Data Science
 
 The solution also relates to Data Science, mainly in the steps of collecting, storing, organizing and processing
 the responses obtained in the experiments.
 
-```mermaid
-flowchart LR
-    A["📝 Data entry<br/>through forms"] --> B["🗄️ Structuring and<br/>storage"]
-    B --> C["⚙️ Processing of the<br/>collected data"]
-    C --> D["📐 Statistical methods<br/>of the tests"]
-    D --> E["📊 Consolidation and<br/>presentation"]
-    E --> F["📄 Reports for<br/>interpretation"]
-```
+<p align="center">
+  <img src="docs/img/mm_README_8.svg" alt="Diagram 8"/>
+</p>
 
 These activities show the importance of data quality, procedure standardization and automated processing for
 obtaining consistent results.
+
+<img width="100%" src="docs/img/as_en_sec_11.svg" alt=""/>
 
 ## 🌍 Potential applications
 
@@ -434,9 +376,13 @@ The proposal has potential for use in different contexts, according to each orga
 The fit for each context depends on the technical requirements, the analysis methods used and the deployment
 conditions.
 
+<img width="100%" src="docs/img/as_en_sec_12.svg" alt=""/>
+
 ## 📄 Full document
 
 **Main document:** [📥 Open the full paper in PDF (in Portuguese)](PFC%20-%20Plataforma%20web%20para%20automa%C3%A7%C3%A3o%20dos%20processos%20de%20an%C3%A1lise%20sensorial%20de%20produtos%20aliment%C3%ADcios.pdf)
+
+<img width="100%" src="docs/img/as_en_sec_13.svg" alt=""/>
 
 ## 📁 Repository Structure
 
@@ -462,4 +408,8 @@ PlataformaWeb-AnaliseSensorial/
 
 <p align="center">
   🌐 <a href="README.pt-BR.md">Ler esta página em português</a>
+</p>
+
+<p align="center">
+  <img width="100%" src="docs/img/as_rodape.svg" alt=""/>
 </p>
